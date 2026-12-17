@@ -6,7 +6,7 @@
     --cor00: #DCDCDC;
     --cor01: #6D6B56;
 
-    --fonte-padrão: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-padrão: Verdana, Geneva, Tahoma, sans-serif;
     --fonte-destaque: "Passion One", sans-serif;
     --fonte-cordel: "Passero One", sans-serif;
 }
@@ -40,23 +40,22 @@ header {
 header > h1 {
     padding-top: 50px;
     font-family: var(--fonte-destaque);
-    font-size: 10em;
+    font-size: 10vw;
     font-variant: small-caps;
 }
 
 header > p {
-    padding-top: 50px;
+    padding-bottom: 50px;
     font-family: var(--fonte-padrão);
-    font-size: 1em;
 }
 
 section {
-    color: black;
     font-family: var(--fonte-cordel);
+    font-size: 3vw;
     padding-top: 10vh;
     padding-bottom: 10vh;
-    line-height: 2em;
     padding-left: 30px;
+    line-height: 2em;
 }
 
 section.normal {
@@ -70,15 +69,16 @@ section.imagem {
 }
 
 section.imagem > p {
-    width: 400px;
     background-color: rgba(211, 211, 211, 0.226);
+    display: inline-block;
+    padding: 5px;
 }
 
 footer {
     background-color: var(--cor01);
+    font-family: var(--fonte-padrão);
     color: white;
     text-align: center;
-    font-size: 0.9em;
     padding: 6px;
 }
 
